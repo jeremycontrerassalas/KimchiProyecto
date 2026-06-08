@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Imagen de producto">
+  <rect width="600" height="450" rx="32" fill="#F2F2F2"/>
+  <rect x="120" y="90" width="360" height="220" rx="28" fill="#243B63" opacity="0.95"/>
+  <circle cx="300" cy="200" r="68" fill="#F28C45"/>
+  <text x="300" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#243B63">Kimchi Foods</text>
+</svg>

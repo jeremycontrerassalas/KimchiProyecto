@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Kimchi Foods Logo">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#243B63"/>
+      <stop offset="100%" stop-color="#F28C45"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="40" fill="url(#g)"/>
+  <circle cx="100" cy="82" r="42" fill="#fff" opacity="0.95"/>
+  <path d="M58 124c14-16 34-24 42-24s28 8 42 24" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <text x="100" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">Kimchi Foods</text>
+</svg>
